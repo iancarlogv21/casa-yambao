@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Casa Yambao">
+  <!-- Ginayang logo ng Casa Yambao (concept). Palitan ng original kapag binigay nila. -->
+  <circle cx="100" cy="100" r="98" fill="#e8e1d2"/>
+  <circle cx="100" cy="100" r="96" fill="none" stroke="#d6ccb8" stroke-width="2"/>
+  <!-- mga dahon: berde sa kaliwa, asul sa kanan -->
+  <g transform="translate(100 106) scale(0.86) translate(-100 -112)">
+    <path d="M100 118 C 70 112, 44 92, 36 66 C 60 74, 84 92, 100 118 Z" fill="#2f8a3a"/>
+    <path d="M100 118 C 78 98, 66 72, 70 44 C 86 62, 98 88, 100 118 Z" fill="#4da13f"/>
+    <path d="M100 118 C 92 92, 94 62, 108 36 C 114 62, 110 92, 100 118 Z" fill="#7cc8ea"/>
+    <path d="M100 118 C 108 90, 124 66, 148 52 C 142 78, 124 102, 100 118 Z" fill="#3c9ad6"/>
+    <path d="M100 118 C 120 104, 146 96, 170 100 C 152 114, 126 120, 100 118 Z" fill="#2b7fc0"/>
+    <!-- alon -->
+    <path d="M38 126 C 62 112, 86 132, 110 122 C 132 113, 150 116, 166 122 C 146 134, 122 140, 100 136 C 80 133, 60 128, 38 126 Z" fill="#3c9ad6"/>
+    <path d="M52 134 C 74 126, 92 140, 114 132 C 130 127, 144 128, 156 131 C 138 140, 118 144, 100 142 C 82 140, 66 137, 52 134 Z" fill="#7cc8ea"/>
+  </g>
+  <!-- pangalan: naka-fix ang lapad para laging kasya sa loob ng bilog -->
+  <text x="100" y="157" text-anchor="middle" textLength="118" lengthAdjust="spacingAndGlyphs"
+        font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17" fill="#5f5f5f">CASA YAMBAO</text>
+</svg>
